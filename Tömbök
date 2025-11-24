@@ -1,0 +1,15 @@
+
+nevek = ["Áron","Béla","Cecil","Dezső","Elemér"]
+magassagok = []
+
+for i in range (0 ,5):
+    m = int(input(f"Kérem {nevek[i]} magasságát: "))
+    magassagok.append(m)
+
+for i in range (0,5):    
+    print(f"{nevek[i]} magassága: {magassagok[i]} cm") 
+print(f"Az átlagmagasságuk: {(magassagok[0]+magassagok[1]+magassagok[2]+magassagok[3]+magassagok[4]) /5}")
+
+szemelyek = [{'nev': n, 'magassag': m} for n, m in zip(nevek, magassagok)]
+szemelyek.sort(key=lambda x: x['nev'])
+print(szemelyek)    
